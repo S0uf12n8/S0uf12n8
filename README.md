@@ -8,8 +8,13 @@ I care about understanding systems correctly, not just getting them to run.
 
 ### 🔧 Currently building
 
-- **[homelab-as-code](https://github.com/S0uf12n8/homelab-as-code)** — Self-hosted homelab on Oracle Cloud, provisioned with Ansible: Linux hardening complete, Docker/reverse proxy/monitoring in progress, k3s + GitOps + Prometheus/Grafana/Loki planned
-- **[ACOMED](https://github.com/S0uf12n8/ACOMED)** — Offline-first healthcare audit platform (React Native + Node.js/PostgreSQL) *(in development)*
+- **[homelab-as-code](https://github.com/S0uf12n8/homelab-as-code)**: servers on Oracle Cloud managed with Ansible. Linux hardening, Docker and a GitHub Actions pipeline that deploys by commit are done; Kubernetes and Argo CD are in progress.
+- **[ACOMED Mobile](https://github.com/ACOMED/acomed-mobile)**: offline-first healthcare audit app, built with a team (React Native, Node.js, PostgreSQL).
+
+### 📦 Also worth a look
+
+- **[ouatkrazn](https://github.com/S0uf12n8/ouatkrazn-public)**: offline billing and meter-reading app for a water association, in French and Arabic (Flask, React, SQLite).
+- **[rpg-combat-cpp](https://github.com/S0uf12n8/rpg-combat-cpp)**: turn-based terminal RPG in C++17, a team project for our OOP course.
 
 ---
 
@@ -25,9 +30,9 @@ I care about understanding systems correctly, not just getting them to run.
 
 ### 🧰 Stack
 
-`Linux` · `Bash` · `Python` · `C` · `C++` · `Docker` · `Ansible` · `Git` · `SQL`
+`Linux` · `Bash` · `Python` · `C` · `C++` · `Docker` · `Ansible` · `GitHub Actions` · `Git` · `SQL`
 
-*(Expanding into Kubernetes, Prometheus/Grafana, and CI/CD as projects land above.)*
+*(Expanding into Kubernetes, Argo CD and Prometheus/Grafana.)*
 
 ---
 

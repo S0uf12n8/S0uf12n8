@@ -4,6 +4,8 @@ Network & systems technician and Computer Engineering student.
 I work with Linux, networking, and infrastructure day to day, and I'm building toward **DevOps / Infrastructure engineering**.
 I care about understanding systems correctly, not just getting them to run.
 
+**[See my portfolio →](https://souf-infra.vercel.app)**
+
 ---
 
 ### 🔧 Currently building
@@ -38,6 +40,7 @@ I care about understanding systems correctly, not just getting them to run.
 
 ### 🔗 Links
 
+- Portfolio: https://souf-infra.vercel.app
 - LinkedIn: https://www.linkedin.com/in/soufiane-oulkadi
 
 ---
